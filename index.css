@@ -1,0 +1,50 @@
+/* Reset dasar */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#500202;
+    font-family:Arial, sans-serif;
+    padding:20px;
+    line-height:1.6;
+}
+
+/* Judul */
+h1{
+    font-weight:bold;
+    color:#821111;
+    margin-bottom:10px;
+}
+
+h2{
+    font-weight:bold;
+    color:#e3dc17;
+    margin-bottom:15px;
+}
+
+/* Paragraf */
+p{
+    color:#5ce10e;
+    margin-bottom:10px;
+}
+
+/* Gambar */
+img{
+    max-width:100%;
+    height:auto;
+    margin:15px 0;
+    border-radius:8px;
+}
+
+/* List */
+ul, ol{
+    padding-left:20px;
+    margin-bottom:15px;
+}
+
+li{
+    margin-bottom:5px;
+}
